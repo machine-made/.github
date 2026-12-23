@@ -9,6 +9,7 @@
 - [`minuit2-rs`](https://github.com/machine-made/minuit2-rs): CERN ROOT Minuit2 in Rust, checked against ROOT
 - [`libsvm-rs`](https://github.com/machine-made/libsvm-rs): LIBSVM in Rust, checked against the C++ original
 - [`liblinear-rs`](https://github.com/machine-made/liblinear-rs): LIBLINEAR in Rust, bit for bit with the C original
+- [`osqp-rs`](https://github.com/machine-made/osqp-rs): OSQP in Rust, checked bit for bit against the C original
 - [`nebula-quanta`](https://github.com/machine-made/nebula-quanta): deterministic Barnes-Hut N-body simulation
 - [`nanochat-rs`](https://github.com/machine-made/nanochat-rs): small language models trained in Rust
 
