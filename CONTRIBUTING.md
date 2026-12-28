@@ -4,12 +4,12 @@ Open an issue first before a large change, so the work fits the repo. Keep
 each pull request to one topic.
 
 Before a pull request, run `mise run check` and make sure it passes.
-Tests are never weakened.
+We never weaken tests.
 
-Security reports: see SECURITY.md in this repository. Do not use public
-issues for security problems.
+For security reports, see [SECURITY.md](https://github.com/machine-made/.github/blob/main/SECURITY.md)
+in this repository. Do not use public issues for security problems.
 
-The licence of each repository is the one stated in that repository.
+Each repository states its own licence.
 
-No response time is promised, and no terms are added beyond what the
-repository itself states.
+We do not promise a response time or add terms beyond what the repository
+itself states.
